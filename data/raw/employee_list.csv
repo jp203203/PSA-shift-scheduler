@@ -1,0 +1,21 @@
+Employee Name,Shift,Average Interactions
+Employee_01,Morning,75
+Employee_02,Morning,70
+Employee_02,Afternoon,41.3
+Employee_02,Evening,70.8
+Employee_03,Morning,65
+Employee_03,Afternoon,23
+Employee_03,Evening,68
+Employee_04,Morning,13.1
+Employee_04,Evening,78
+Employee_04,Afternoon,25
+Employee_05,Afternoon,41.3
+Employee_05,Morning,59.8
+Employee_06,Morning,40
+Employee_06,Evening,64
+Employee_06,Afternoon,33
+Employee_07,Afternoon,49
+Employee_08,Afternoon,29
+Employee_08,Evening,19.9
+Employee_08,Morning,16.8
+Employee_09,Evening,79.7

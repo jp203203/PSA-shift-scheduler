@@ -1,0 +1,13 @@
+[project]
+name = "shift-scheduler"
+version = "0.1.0"
+description = "Optymalizacja harmonogramu czasu pracy w sklepie wielobranżowym"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
